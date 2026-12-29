@@ -19,7 +19,7 @@ A 2D pixel-art platformer developed using **Unity and C#**. Run, jump and wall-j
 - **Libraries:** DOTween, UniTask, TextMesh Pro
 - **IDE:** Visual Studio Code Editor
 - **Version Control:** Git & GitHub
-- **Target Platform:** Windows
+- **Target Platform:** WebGL
 
 ## 🎯 Game Features
 
