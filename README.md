@@ -10,7 +10,21 @@ A 2D pixel-art platformer developed using **Unity and C#**. Run, jump and wall-j
 
 ## 🎥 Gameplay Video
 
-[![Watch Gameplay Demo](https://img.youtube.com/vi/dCWD_KgEHOI/0.jpg)](https://youtu.be/dCWD_KgEHOI)
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=dCWD_KgEHOI">
+    <img
+      src="https://img.youtube.com/vi/dCWD_KgEHOI/maxresdefault.jpg"
+      alt="Watch Pixel Stomp Gameplay Demo"
+      width="700"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=dCWD_KgEHOI">
+    ▶️ <b>Watch Gameplay Demo on YouTube</b>
+  </a>
+</p>
 
 ## 🛠️ Technologies Used
 
