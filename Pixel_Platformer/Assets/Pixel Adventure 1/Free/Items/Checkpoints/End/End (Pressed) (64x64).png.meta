@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -69,10 +69,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -176,12 +176,12 @@ TextureImporter:
       name: End (Pressed) (64x64)_0
       rect:
         serializedVersion: 2
-        x: 8
+        x: 9
         y: 0
-        width: 48
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 46
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -198,12 +198,12 @@ TextureImporter:
       name: End (Pressed) (64x64)_1
       rect:
         serializedVersion: 2
-        x: 72
+        x: 73
         y: 0
-        width: 48
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 46
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -220,12 +220,12 @@ TextureImporter:
       name: End (Pressed) (64x64)_2
       rect:
         serializedVersion: 2
-        x: 136
+        x: 137
         y: 0
-        width: 48
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 46
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -242,12 +242,12 @@ TextureImporter:
       name: End (Pressed) (64x64)_3
       rect:
         serializedVersion: 2
-        x: 200
+        x: 201
         y: 0
-        width: 48
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 46
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -264,12 +264,12 @@ TextureImporter:
       name: End (Pressed) (64x64)_4
       rect:
         serializedVersion: 2
-        x: 264
+        x: 265
         y: 0
-        width: 48
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 46
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -286,12 +286,12 @@ TextureImporter:
       name: End (Pressed) (64x64)_5
       rect:
         serializedVersion: 2
-        x: 328
+        x: 329
         y: 0
-        width: 48
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 46
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -308,12 +308,12 @@ TextureImporter:
       name: End (Pressed) (64x64)_6
       rect:
         serializedVersion: 2
-        x: 392
+        x: 393
         y: 0
-        width: 48
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 46
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -330,12 +330,12 @@ TextureImporter:
       name: End (Pressed) (64x64)_7
       rect:
         serializedVersion: 2
-        x: 456
+        x: 457
         y: 0
-        width: 48
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 46
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -352,7 +352,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: f68d16529eccb5348a40d610a50340eb
     internalID: 0
     vertices: []
     indices: 
@@ -360,7 +360,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       End (Pressed) (64x64)_0: -6413723104087012207
       End (Pressed) (64x64)_1: 3929474280128384605

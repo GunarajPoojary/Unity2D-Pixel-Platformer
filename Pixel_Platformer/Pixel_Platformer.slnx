@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="Platformer.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="DOTween.Modules.csproj" />
+  <Project Path="GP.Utils.Gizmo.csproj" />
+</Solution>

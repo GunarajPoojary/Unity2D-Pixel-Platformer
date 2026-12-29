@@ -11,13 +11,13 @@ TagManager:
   - 
   - Water
   - UI
-  - Walkable
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Ground
+  - Player
+  - OneWay
+  - Enemy
+  - Breakable
+  - Collectible
+  - Goal
   - 
   - 
   - 
@@ -40,6 +40,9 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Transition
+    uniqueID: 2250967193
     locked: 0
   m_RenderingLayers:
   - Default
