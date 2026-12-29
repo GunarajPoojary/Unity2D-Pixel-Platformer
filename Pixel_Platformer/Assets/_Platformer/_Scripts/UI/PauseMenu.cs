@@ -1,4 +1,5 @@
 using System;
+using DG.Tweening;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -18,9 +19,19 @@ namespace PixelPlatformer
 
         [SerializeField] private SettingsPanel _settingsPanel;
 
+        [Header("Overlay")]
+        [SerializeField] private CanvasGroup _overlayCanvasGroup;
+        [SerializeField] private float _overlayFadeDuration = 0.5f;
+
+        private Action _onConfirmed;
+        private Action _onCancelled;
+
         private void Start()
         {
             _settingsPanel.PlayClose();
+
+            _overlayCanvasGroup.alpha = 0f;
+            _overlayCanvasGroup.blocksRaycasts = false;
         }
 
         private void OnEnable()
@@ -32,7 +43,8 @@ namespace PixelPlatformer
             _quitButton.onClick.AddListener(QuitGame);
             _settingsPanel.EraseRequested += HandleDataEraseRequest;
 
-            _confirmDialog.OnConfirmQuit += HandleCancelConfirm;
+            _confirmDialog.OnConfirmQuit += HandleConfirm;
+            _confirmDialog.OnCancelQuit += HandleCancel;
         }
 
         private void OnDisable()
@@ -44,11 +56,13 @@ namespace PixelPlatformer
             _quitButton.onClick.RemoveListener(QuitGame);
             _settingsPanel.EraseRequested -= HandleDataEraseRequest;
 
-            _confirmDialog.OnConfirmQuit -= HandleCancelConfirm;
+            _confirmDialog.OnConfirmQuit -= HandleConfirm;
+            _confirmDialog.OnCancelQuit -= HandleCancel;
         }
 
         public void Open(Action onComplete = null)
         {
+            ShowOverlay();
             _panelScaleTween.PlayOpen(() =>
             {
                 onComplete?.Invoke();
@@ -57,6 +71,7 @@ namespace PixelPlatformer
 
         public void Close(Action onComplete = null)
         {
+            HideOverlay();
             _panelScaleTween.PlayClose(() =>
             {
                 onComplete?.Invoke();
@@ -83,17 +98,43 @@ namespace PixelPlatformer
 
         private void GoToMainMenu()
         {
-            GameManager.Instance.GoToMainMenu();
+            _panelScaleTween.PlayClose();
+            AskConfirmation("Go to Main Menu? Your progress in this level will be lost.",
+                            onConfirmed: () => GameManager.Instance.GoToMainMenu(),
+                            onCancelled: () => Open());
+        }
+
+        private void QuitGame()
+        {
+            _panelScaleTween.PlayClose();
+            AskConfirmation("Are you sure you want to quit?",
+                            onConfirmed: () => GameManager.Instance.QuitGame(),
+                            onCancelled: () => Open());
         }
 
         private void HandleDataEraseRequest()
         {
-            _confirmDialog.PlayOpen("This will take you to Main Menu, are you sure you want to do this?");
+            _settingsPanel.PlayClose();
+            AskConfirmation("This will erase your progress and take you to the Main Menu. Are you sure?",
+                            onConfirmed: EraseDataAndGoToMainMenu,
+                            onCancelled: () => _settingsPanel.PlayOpen());
         }
 
-        private void HandleCancelConfirm()
+        private void AskConfirmation(string message, Action onConfirmed, Action onCancelled)
         {
-            EraseDataAndGoToMainMenu();
+            _onConfirmed = onConfirmed;
+            _onCancelled = onCancelled;
+            _confirmDialog.PlayOpen(message);
+        }
+
+        private void HandleConfirm()
+        {
+            _onConfirmed?.Invoke();
+        }
+
+        private void HandleCancel()
+        {
+            _onCancelled?.Invoke();
         }
 
         private void EraseDataAndGoToMainMenu()
@@ -103,9 +144,18 @@ namespace PixelPlatformer
             GameManager.Instance.GoToMainMenu();
         }
 
-        private void QuitGame()
+        private void ShowOverlay()
         {
-            _confirmDialog.PlayOpen("Are you sure you want to quit?");
+            _overlayCanvasGroup.blocksRaycasts = true;
+            _overlayCanvasGroup.DOKill();
+            _overlayCanvasGroup.DOFade(1f, _overlayFadeDuration).SetLink(_overlayCanvasGroup.gameObject);
+        }
+
+        private void HideOverlay()
+        {
+            _overlayCanvasGroup.blocksRaycasts = false;
+            _overlayCanvasGroup.DOKill();
+            _overlayCanvasGroup.DOFade(0f, _overlayFadeDuration).SetLink(_overlayCanvasGroup.gameObject);
         }
     }
 }

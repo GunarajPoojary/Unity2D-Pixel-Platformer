@@ -10,10 +10,10 @@ GameObject:
   m_Component:
   - component: {fileID: 6040155750052310382}
   - component: {fileID: 1242868717384481622}
+  - component: {fileID: 506823854681874204}
   - component: {fileID: 3944629341489161496}
   - component: {fileID: 7146554880508641780}
-  - component: {fileID: 8894381502722844938}
-  - component: {fileID: 2338501650456539591}
+  - component: {fileID: 8138093053612470853}
   m_Layer: 9
   m_Name: Ghost
   m_TagString: Untagged
@@ -30,7 +30,7 @@ Transform:
   m_GameObject: {fileID: 8862194796472090156}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 21.25, y: -7.125, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -38,7 +38,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1242868717384481622
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -95,6 +95,29 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!95 &506823854681874204
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8862194796472090156}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 1111609178db5b14191ca4bfde178e36, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!61 &3944629341489161496
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -153,64 +176,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e56dd8325d4101468f4cf29f2e5fc4d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  _runSpeed: 3
-  _playerMask:
-    serializedVersion: 2
-    m_Bits: 128
-  _idleTime: 1
   _visibleTime: 3
   _hiddenTime: 2
-  _idleClip:
-    monoBehaviour: {fileID: 7146554880508641780}
-    _renderer: {fileID: 1242868717384481622}
-    _sprites:
-    - {fileID: 4740742658319907719, guid: 6a776e4f260a6ff4baec9c34870e161e, type: 3}
-    - {fileID: -1280504103846584438, guid: 6a776e4f260a6ff4baec9c34870e161e, type: 3}
-    - {fileID: -7778519746354220618, guid: 6a776e4f260a6ff4baec9c34870e161e, type: 3}
-    - {fileID: -4610024896826334718, guid: 6a776e4f260a6ff4baec9c34870e161e, type: 3}
-    - {fileID: -297012856949671142, guid: 6a776e4f260a6ff4baec9c34870e161e, type: 3}
-    - {fileID: -4935324006592396102, guid: 6a776e4f260a6ff4baec9c34870e161e, type: 3}
-    - {fileID: 4951597289470662527, guid: 6a776e4f260a6ff4baec9c34870e161e, type: 3}
-    - {fileID: -3747086668998301680, guid: 6a776e4f260a6ff4baec9c34870e161e, type: 3}
-    - {fileID: 2626477834240146489, guid: 6a776e4f260a6ff4baec9c34870e161e, type: 3}
-    - {fileID: -820748739254766286, guid: 6a776e4f260a6ff4baec9c34870e161e, type: 3}
-    _loop: 1
-    _frameRate: 12
-  _appearClip:
-    monoBehaviour: {fileID: 7146554880508641780}
-    _renderer: {fileID: 1242868717384481622}
-    _sprites:
-    - {fileID: 6674197358033493788, guid: d31386601760ad34391804bb25dda4fc, type: 3}
-    - {fileID: 1810668921, guid: d31386601760ad34391804bb25dda4fc, type: 3}
-    - {fileID: 2016503411, guid: d31386601760ad34391804bb25dda4fc, type: 3}
-    - {fileID: 280936924, guid: d31386601760ad34391804bb25dda4fc, type: 3}
-    _loop: 0
-    _frameRate: 12
-  _disappearClip:
-    monoBehaviour: {fileID: 7146554880508641780}
-    _renderer: {fileID: 1242868717384481622}
-    _sprites:
-    - {fileID: -5097002624622362120, guid: 27ebaa741de7dca48af4bdf3d2e22079, type: 3}
-    - {fileID: 1966135925, guid: 27ebaa741de7dca48af4bdf3d2e22079, type: 3}
-    - {fileID: -152761215, guid: 27ebaa741de7dca48af4bdf3d2e22079, type: 3}
-    - {fileID: -1582912032, guid: 27ebaa741de7dca48af4bdf3d2e22079, type: 3}
-    _loop: 0
-    _frameRate: 12
-  _hitClip:
-    monoBehaviour: {fileID: 7146554880508641780}
-    _renderer: {fileID: 1242868717384481622}
-    _sprites:
-    - {fileID: -8625846662236638254, guid: 88dcbd3a40bd65f4b8833ebb8fa48d17, type: 3}
-    - {fileID: 1570143437731978870, guid: 88dcbd3a40bd65f4b8833ebb8fa48d17, type: 3}
-    - {fileID: 293275071455328999, guid: 88dcbd3a40bd65f4b8833ebb8fa48d17, type: 3}
-    - {fileID: -3073595936789769836, guid: 88dcbd3a40bd65f4b8833ebb8fa48d17, type: 3}
-    - {fileID: 2640212775168743854, guid: 88dcbd3a40bd65f4b8833ebb8fa48d17, type: 3}
-    _loop: 0
-    _frameRate: 12
+  _runSpeed: 2
   _patrolOffsetX: 0
-  _patrolWidth: 11.13
+  _patrolWidth: 8
   _bodyHalfWidth: 0.5
---- !u!114 &8894381502722844938
+--- !u!114 &8138093053612470853
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -219,30 +191,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 8862194796472090156}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 581d90542a5e2114b94701323101c0a4, type: 3}
+  m_Script: {fileID: 11500000, guid: 530f55201e6c0f34594e7f99ba3489c4, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Platformer::PixelPlatformer.Hittable
+  m_EditorClassIdentifier: Platformer::PixelPlatformer.EnemyHittable
   _turnAngle: 15
   _jumpHeight: 0.8
   _jumpDuration: 0.6
   _turnSpeed: 0.2
   _fallAcceleration: 1
   _fallSpeed: 0.5
-  _renderer: {fileID: 1242868717384481622}
---- !u!114 &2338501650456539591
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8862194796472090156}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 42ee8006728456e449cfd801198a592c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Platformer::PixelPlatformer.StompImpactTrigger
-  _targetMask:
-    serializedVersion: 2
-    m_Bits: 128
-  _normalThreshold: 0.5
-  _impactForce: 25
+  _stompAudioClip: {fileID: 8300000, guid: 92dcbe03742098e4a998055d7a778b24, type: 3}

@@ -13,9 +13,7 @@ GameObject:
   - component: {fileID: 2264809433663184496}
   - component: {fileID: 5806835532036448704}
   - component: {fileID: 7667332335616082944}
-  - component: {fileID: 8136452425888442327}
-  - component: {fileID: 3388058187807179001}
-  - component: {fileID: 5500803385283984313}
+  - component: {fileID: 9213845351139836550}
   m_Layer: 9
   m_Name: Slime
   m_TagString: Untagged
@@ -40,7 +38,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1269455871275540925
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -97,6 +95,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!61 &2264809433663184496
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -187,7 +186,7 @@ MonoBehaviour:
   _slimePool: {fileID: 0}
   _particleInterval: 0.35
   _renderer: {fileID: 1269455871275540925}
---- !u!114 &8136452425888442327
+--- !u!114 &9213845351139836550
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -196,47 +195,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 1151150513933410210}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ec1bb8a094ce5ea43bf3602bb2450bef, type: 3}
+  m_Script: {fileID: 11500000, guid: 530f55201e6c0f34594e7f99ba3489c4, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Platformer::PixelPlatformer.EnemyHitterBehaviour
-  _targetMask:
-    serializedVersion: 2
-    m_Bits: 128
-  _threshold: 0.5
-  _hitFromTop: 0
---- !u!114 &3388058187807179001
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1151150513933410210}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 581d90542a5e2114b94701323101c0a4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Platformer::PixelPlatformer.Hittable
+  m_EditorClassIdentifier: Platformer::PixelPlatformer.EnemyHittable
   _turnAngle: 15
   _jumpHeight: 0.8
   _jumpDuration: 0.6
   _turnSpeed: 0.2
   _fallAcceleration: 1
   _fallSpeed: 0.5
-  _renderer: {fileID: 1269455871275540925}
---- !u!114 &5500803385283984313
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1151150513933410210}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 42ee8006728456e449cfd801198a592c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Platformer::PixelPlatformer.StompImpactTrigger
-  _targetMask:
-    serializedVersion: 2
-    m_Bits: 128
-  _normalThreshold: 0.5
-  _impactForce: 25
+  _stompAudioClip: {fileID: 8300000, guid: 92dcbe03742098e4a998055d7a778b24, type: 3}

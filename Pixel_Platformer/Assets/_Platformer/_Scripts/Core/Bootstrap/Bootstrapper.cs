@@ -1,8 +1,14 @@
+using System;
+using Cysharp.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.Networking;
 
 namespace PixelPlatformer
 {
+    /// <summary>
+    /// Entry point which initializes core objects and loads main menu
+    /// </summary>
     public class Bootstrapper : MonoBehaviour
     {
         [SerializeField] private SceneReference _mainMenuScene;
@@ -14,6 +20,8 @@ namespace PixelPlatformer
         [SerializeField] private GameManager _gameManagerPrefab;
         [SerializeField] private ProgressionManager _gameProgressDataManagerPrefab;
         [SerializeField] private SceneController _sceneControllerPrefab;
+
+        [SerializeField] private string[] _tutorialVideos;
 
         private AudioManager _audioManager;
         private SceneController _sceneController;
@@ -27,17 +35,50 @@ namespace PixelPlatformer
             // Initialize managers
             SetupObjects();
 
-            // load main Menu Music to memory
+            // load main menu music and tutorial videos at the same time
+            UniTask videos = PreloadVideos();
             await _gameManager.PreloadMainMenuMusic();
+            await videos;
 
             await _sceneController.LoadMainMenu();
 
             _gameManager.PlayMainMenuMusic();
         }
 
+        private UniTask PreloadVideos()
+        {
+            var downloads = new UniTask[_tutorialVideos.Length];
+
+            for (int i = 0; i < downloads.Length; i++)
+                downloads[i] = PreloadVideo(_tutorialVideos[i]);
+
+            return UniTask.WhenAll(downloads);
+        }
+
+        // Downloads the file once so the browser can serve it from its cache later
+        private async UniTask PreloadVideo(string fileName)
+        {
+            string url = $"{Application.streamingAssetsPath}/{fileName}";
+
+            // in the Editor and desktop builds the file is already on disk
+            if (!url.Contains("://")) return;
+
+            try
+            {
+                using UnityWebRequest request = UnityWebRequest.Get(url);
+                request.timeout = 30;
+                await request.SendWebRequest();
+            }
+            catch (Exception e)
+            {
+                // a missing video must not stop the game from starting
+                Debug.LogWarning($"Could not preload {fileName}: {e.Message}");
+            }
+        }
+
         private void SetupObjects()
         {
-            _audioManager.Initialize();
+            _audioManager.LoadData();
             _gameManager.Setup(_sceneController);
             _gameProgressDataManager.Init(_gameManager.TotalLevels);
         }

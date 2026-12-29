@@ -10,6 +10,10 @@ namespace PixelPlatformer
     {
         [SerializeField] private PanelScaleTween _panelScaleTween;
 
+        [Header("Overlay")]
+        [SerializeField] private CanvasGroup _overlayCanvasGroup;
+        [SerializeField] private float _overlayFadeDuration = 0.5f;
+
         [Header("Audio")]
         [SerializeField] private AudioClip _levelFailedClip;
 
@@ -40,6 +44,7 @@ namespace PixelPlatformer
         public void Open(Action onComplete = null)
         {
             AudioManager.Instance.PlaySFX(_levelFailedClip);
+            ShowOverlay();
 
             _panelScaleTween.PlayOpen(() =>
             {
@@ -49,6 +54,7 @@ namespace PixelPlatformer
 
         public void Close(Action onComplete = null)
         {
+            HideOverlay();
             _panelScaleTween.PlayClose(() =>
             {
                 onComplete?.Invoke();
@@ -63,6 +69,20 @@ namespace PixelPlatformer
         private void MainMenu()
         {
             GameManager.Instance.GoToMainMenu();
+        }
+
+        private void ShowOverlay()
+        {
+            _overlayCanvasGroup.blocksRaycasts = true;
+            _overlayCanvasGroup.DOKill();
+            _overlayCanvasGroup.DOFade(1f, _overlayFadeDuration).SetLink(_overlayCanvasGroup.gameObject);
+        }
+
+        private void HideOverlay()
+        {
+            _overlayCanvasGroup.blocksRaycasts = false;
+            _overlayCanvasGroup.DOKill();
+            _overlayCanvasGroup.DOFade(0f, _overlayFadeDuration).SetLink(_overlayCanvasGroup.gameObject);
         }
     }
 }

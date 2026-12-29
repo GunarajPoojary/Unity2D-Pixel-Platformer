@@ -24,7 +24,7 @@ MonoBehaviour:
   <JumpCutMultiplier>k__BackingField: 0.502
   <JumpBufferTime>k__BackingField: 0.164
   <GroundedVerticalVelocity>k__BackingField: 0.1
-  <CoyoteTime>k__BackingField: 0.18
+  <CoyoteTime>k__BackingField: 0.2
   <WallSlideSpeed>k__BackingField: 2
   <WallJumpHorizontalForce>k__BackingField: 5
   <WallJumpVerticalVelocity>k__BackingField: 20
@@ -33,7 +33,7 @@ MonoBehaviour:
   <GroundCheckDistance>k__BackingField: 0.01
   <GroundMask>k__BackingField:
     serializedVersion: 2
-    m_Bits: 64
+    m_Bits: 1088
   <OneWayMask>k__BackingField:
     serializedVersion: 2
     m_Bits: 256

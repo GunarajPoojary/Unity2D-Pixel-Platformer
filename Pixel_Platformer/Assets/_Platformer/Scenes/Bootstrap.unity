@@ -169,6 +169,14 @@ MonoBehaviour:
   _gameManagerPrefab: {fileID: 4664728171210912164, guid: 8caf648b178527a4681eef01cdb94898, type: 3}
   _gameProgressDataManagerPrefab: {fileID: 5439042786647085304, guid: fb3a99c2d8d8978488af8f74145ea161, type: 3}
   _sceneControllerPrefab: {fileID: 7223437604664794092, guid: c28b978a258bd2342b2248e882d7a7d3, type: 3}
+  _tutorialVideos:
+  - Moveguide.mp4
+  - Shortjumpguide.mp4
+  - Highjumpguide.mp4
+  - Shortjumpoutguide.mp4
+  - Highjumpoutguide1.mp4
+  - Walljumpguide.mp4
+  - Enemyhitguide.mp4
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -52,25 +52,5 @@ namespace PixelPlatformer
                      onComplete?.Invoke();
                  });
         }
-
-#if UNITY_EDITOR
-        [ContextMenu("Test Open")]
-        private void TestOpen()
-        {
-            PlayOpen(() =>
-            {
-                Debug.Log("Open complete", this);
-            });
-        }
-
-        [ContextMenu("Test Close")]
-        private void TestClose()
-        {
-            PlayClose(() =>
-            {
-                Debug.Log("Close complete", this);
-            });
-        }
-#endif
     }
 }

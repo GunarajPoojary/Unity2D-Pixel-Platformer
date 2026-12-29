@@ -144,7 +144,7 @@ namespace PixelPlatformer
             _loadingScreen.SetProgress(0.3f);
 
 
-            bool hasNextLevel = levelIndex < _levels.Length;
+            bool hasNextLevel = levelIndex <= _levels.Length; // index starts with 1
 
             if (!hasNextLevel)
             {

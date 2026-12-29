@@ -34,11 +34,6 @@ namespace PixelPlatformer
             SaveData();
         }
 
-        public void Initialize()
-        {
-            LoadData();
-        }
-
         #region Music
         public void SetMusicVolume(float volume)
         {
@@ -81,7 +76,7 @@ namespace PixelPlatformer
         #endregion
 
         #region Save/Load
-        private void LoadData()
+        public void LoadData()
         {
             _musicVolume = PlayerPrefs.GetFloat(MUSIC_KEY, 1f);
             _sFXVolume = PlayerPrefs.GetFloat(SFX_KEY, 1f);

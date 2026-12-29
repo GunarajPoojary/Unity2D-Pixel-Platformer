@@ -37,7 +37,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &915529959870375836
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -94,6 +94,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!50 &7475752199675542615
 Rigidbody2D:
   serializedVersion: 5
@@ -216,7 +217,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &7945003386331417386
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -273,6 +274,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!50 &2034172540057243831
 Rigidbody2D:
   serializedVersion: 5
@@ -348,14 +350,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6821b4add0bca0540a2090cf791a9df3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Platformer::PixelPlatformer.Bullet
-  _speed: 6
-  _lifetime: 4
+  _speed: 4
   _hitMask:
     serializedVersion: 2
     m_Bits: 448
-  _playerMask:
-    serializedVersion: 2
-    m_Bits: 128
   _renderer: {fileID: 7945003386331417386}
   _collider: {fileID: 3592230687206531533}
   _chunks:
@@ -402,7 +400,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6237151326557369099
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -459,6 +457,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!50 &16326924596489818
 Rigidbody2D:
   serializedVersion: 5

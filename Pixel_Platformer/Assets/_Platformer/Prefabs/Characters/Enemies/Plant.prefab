@@ -44,8 +44,7 @@ GameObject:
   - component: {fileID: 2546109844294177000}
   - component: {fileID: 3675992081834935832}
   - component: {fileID: 9006485551995984317}
-  - component: {fileID: 4291117616374781587}
-  - component: {fileID: 746232557202226461}
+  - component: {fileID: 23961400633286984}
   m_Layer: 9
   m_Name: Plant
   m_TagString: Untagged
@@ -71,7 +70,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6347533051124530868
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -128,6 +127,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!95 &2546109844294177000
 Animator:
   serializedVersion: 7
@@ -184,7 +184,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.0037670135, y: -0.06401849}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -194,7 +194,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.75, y: 2.625}
+  m_Size: {x: 2.486393, y: 2.496963}
   m_EdgeRadius: 0
 --- !u!114 &9006485551995984317
 MonoBehaviour:
@@ -211,14 +211,11 @@ MonoBehaviour:
   _playerMask:
     serializedVersion: 2
     m_Bits: 128
-  _obstacleMask:
-    serializedVersion: 2
-    m_Bits: 64
   _detectRange: 15.2
-  _detectHeight: 2
+  _detectHeight: 1
   _muzzle: {fileID: 8390397599616150555}
   _bulletPool: {fileID: 0}
---- !u!114 &4291117616374781587
+--- !u!114 &23961400633286984
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -227,30 +224,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 6770867916829321259}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 581d90542a5e2114b94701323101c0a4, type: 3}
+  m_Script: {fileID: 11500000, guid: 530f55201e6c0f34594e7f99ba3489c4, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Platformer::PixelPlatformer.Hittable
+  m_EditorClassIdentifier: Platformer::PixelPlatformer.EnemyHitHandler
   _turnAngle: 15
   _jumpHeight: 0.8
   _jumpDuration: 0.6
   _turnSpeed: 0.2
   _fallAcceleration: 1
   _fallSpeed: 0.5
-  _renderer: {fileID: 6347533051124530868}
---- !u!114 &746232557202226461
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6770867916829321259}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 42ee8006728456e449cfd801198a592c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Platformer::PixelPlatformer.StompImpactTrigger
-  _targetMask:
-    serializedVersion: 2
-    m_Bits: 128
-  _normalThreshold: 0.5
-  _impactForce: 25
+  _stompAudioClip: {fileID: 8300000, guid: 92dcbe03742098e4a998055d7a778b24, type: 3}

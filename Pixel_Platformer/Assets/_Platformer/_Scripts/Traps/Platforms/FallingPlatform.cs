@@ -90,7 +90,7 @@ namespace PixelPlatformer
 
         private IEnumerator ShakeRoutine(float amount, float duration)
         {
-            Transform t = _renderer.transform;
+            Transform transform = _renderer.transform;
             float elapsed = 0f;
 
             while (duration < 0f || elapsed < duration)
@@ -98,12 +98,12 @@ namespace PixelPlatformer
                 elapsed += Time.deltaTime;
 
                 Vector2 offset = Random.insideUnitCircle * amount;
-                t.localPosition = _rendererStartLocalPos + (Vector3)offset;
+                transform.localPosition = _rendererStartLocalPos + (Vector3)offset;
 
                 yield return null;
             }
 
-            t.localPosition = _rendererStartLocalPos;
+            transform.localPosition = _rendererStartLocalPos;
             _shakeRoutine = null;
         }
 

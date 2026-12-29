@@ -2,18 +2,11 @@ using UnityEngine;
 
 namespace PixelPlatformer
 {
-    [System.Serializable]
-    public struct LevelObjectives
-    {
-        public int totalFruits;
-        public int totalEnemies;
-        public float estimatedCompletionTime;
-    }
     public class LevelManager : Singleton<LevelManager>
     {
-        [SerializeField] private float _despawnHeight = 2.5f;
         [SerializeField] private LevelObjectives _levelObjectives;
         [SerializeField] private LevelScoreDataSO _scoreData;
+        [SerializeField] private float _despawnHeight = 2.5f;
 
         [SerializeField] private StartCheckpoint _startCheckpoint;
         [SerializeField] private EndCheckpoint _endCheckpoint;

@@ -166,7 +166,4 @@ MonoBehaviour:
     - {fileID: 4723107735738678597, guid: 9eadc18b9331bd74fbf2d429f9c74b16, type: 3}
     _loop: 0
     _frameRate: 12
-  _targetMask:
-    serializedVersion: 2
-    m_Bits: 128
-  _impactForce: 35
+  _bounceForce: 35

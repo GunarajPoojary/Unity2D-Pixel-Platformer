@@ -4,7 +4,7 @@ using UnityEngine;
 namespace PixelPlatformer
 {
     /// <summary>
-    /// Component that follows the target smoothly
+    /// Component that follows the target smoothly horizontally
     /// </summary>
     public class FollowCamera : MonoBehaviour
     {

@@ -2,6 +2,9 @@ using UnityEngine;
 
 namespace PixelPlatformer
 {
+    /// <summary>
+    /// Uses spritesheet based progressbar.
+    /// </summary>
     public class LoadingScreen : MonoBehaviour
     {
         [SerializeField] private PixelProgressBar _progressBar;

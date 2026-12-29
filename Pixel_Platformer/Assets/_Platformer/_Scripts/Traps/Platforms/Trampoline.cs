@@ -6,16 +6,13 @@ namespace PixelPlatformer
     public class Trampoline : MonoBehaviour
     {
         [SerializeField] private SingleClipAnimator _jumpClipAnimator;
-        [SerializeField] private LayerMask _targetMask;
-        [SerializeField] private float _impactForce = 20f;
+        [SerializeField] private float _bounceForce = 35f;
 
-        private void OnTriggerEnter2D(Collider2D other)
+        private void OnTriggerEnter2D(Collider2D col)
         {
-            if ((_targetMask & (1 << other.gameObject.layer)) == 0) return;
-
-            if (other.TryGetComponent(out IImpactable impactable) && impactable.IsImpactable)
+            if (col.TryGetComponent(out IBouncable bouncable))
             {
-                impactable.ApplyImpact(gameObject, _impactForce);
+                bouncable.Bounce(_bounceForce);
                 _jumpClipAnimator.PlayClip();
             }
         }

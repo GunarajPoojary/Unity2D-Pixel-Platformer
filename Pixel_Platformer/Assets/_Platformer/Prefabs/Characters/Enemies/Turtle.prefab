@@ -10,10 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 3032745100986740028}
   - component: {fileID: 7222763614365125936}
+  - component: {fileID: 4204080878067432811}
   - component: {fileID: 6024390525866217217}
   - component: {fileID: 9200268437158822518}
-  - component: {fileID: 5012194067115169406}
-  - component: {fileID: 6631219942407801260}
   m_Layer: 0
   m_Name: Turtle
   m_TagString: Untagged
@@ -38,7 +37,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &7222763614365125936
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -95,6 +94,29 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!95 &4204080878067432811
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2117791794402323369}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f06f7a37c35e4104b99738fbc72cbc4e, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!61 &6024390525866217217
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -129,7 +151,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: -0.06491637}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -139,7 +161,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 1
-  m_Size: {x: 2.75, y: 1.625}
+  m_Size: {x: 2.47, y: 1.4951673}
   m_EdgeRadius: 0
 --- !u!114 &9200268437158822518
 MonoBehaviour:
@@ -153,117 +175,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3afbae311423f214da74bcc5379b4aef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Platformer::PixelPlatformer.TurtleController
-  _idleNoSpikeTime: 2
-  _idleSpikeTime: 2
-  _idleNoSpike:
-    monoBehaviour: {fileID: 9200268437158822518}
-    _renderer: {fileID: 7222763614365125936}
-    _sprites:
-    - {fileID: 6190290184256176644, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: 4419433348804409680, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: 5120924620761811319, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: -7949564133944259489, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: 8741278080102639359, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: -3850387062680466872, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: -1931599494120593878, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: 7927765829452698715, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: -5412653368839858781, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: -2619973207249853711, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: -355646925745336004, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: -6887429650083632577, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: 1549229438326535822, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    - {fileID: 5687858013598614508, guid: 494a7355f6cb33e40bd7e26998ceeb6d, type: 3}
-    _loop: 1
-    _frameRate: 12
-  _spikeOut:
-    monoBehaviour: {fileID: 9200268437158822518}
-    _renderer: {fileID: 7222763614365125936}
-    _sprites:
-    - {fileID: -8242673411568606026, guid: cfc53ab82e4d6e94fbd6618a49566b4f, type: 3}
-    - {fileID: 4196498977797660241, guid: cfc53ab82e4d6e94fbd6618a49566b4f, type: 3}
-    - {fileID: 3521043083920334361, guid: cfc53ab82e4d6e94fbd6618a49566b4f, type: 3}
-    - {fileID: -3280307549380766861, guid: cfc53ab82e4d6e94fbd6618a49566b4f, type: 3}
-    - {fileID: -7302319356319706587, guid: cfc53ab82e4d6e94fbd6618a49566b4f, type: 3}
-    - {fileID: -4314687365429215179, guid: cfc53ab82e4d6e94fbd6618a49566b4f, type: 3}
-    - {fileID: -365396325009552889, guid: cfc53ab82e4d6e94fbd6618a49566b4f, type: 3}
-    - {fileID: 7952615334640270452, guid: cfc53ab82e4d6e94fbd6618a49566b4f, type: 3}
-    _loop: 0
-    _frameRate: 12
-  _idleSpike:
-    monoBehaviour: {fileID: 9200268437158822518}
-    _renderer: {fileID: 7222763614365125936}
-    _sprites:
-    - {fileID: 465714023092435484, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: 8862490222565589630, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: -7164717331080177336, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: 1962138871321647908, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: -840447466275695569, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: 5629702529297757077, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: -4725667852836032128, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: -6865482989403273345, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: -1538163890388186253, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: 4724497281240594592, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: 3272513657633947714, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: 2235755818663925970, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: 6463630631227260293, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    - {fileID: 7077028586981707605, guid: 4f4c72f059dc11d4a96b36ad6924d582, type: 3}
-    _loop: 1
-    _frameRate: 12
-  _spikeIn:
-    monoBehaviour: {fileID: 9200268437158822518}
-    _renderer: {fileID: 7222763614365125936}
-    _sprites:
-    - {fileID: 567503552137126023, guid: 20fc493d424210e46a06011cac290f7b, type: 3}
-    - {fileID: 8413887159364681965, guid: 20fc493d424210e46a06011cac290f7b, type: 3}
-    - {fileID: -5132206593308845384, guid: 20fc493d424210e46a06011cac290f7b, type: 3}
-    - {fileID: -1167082450651053415, guid: 20fc493d424210e46a06011cac290f7b, type: 3}
-    - {fileID: 7149597647335768280, guid: 20fc493d424210e46a06011cac290f7b, type: 3}
-    - {fileID: 6110803369164349898, guid: 20fc493d424210e46a06011cac290f7b, type: 3}
-    - {fileID: 1898844476723154255, guid: 20fc493d424210e46a06011cac290f7b, type: 3}
-    - {fileID: 1883916774536352834, guid: 20fc493d424210e46a06011cac290f7b, type: 3}
-    _loop: 0
-    _frameRate: 12
-  _renderer: {fileID: 7222763614365125936}
-  _hazard:
-    _targetMask:
-      serializedVersion: 2
-      m_Bits: 128
-    _idleSpikeDirections: 13
-    _idleNoSpikeDirections: 12
-  _stompTrigger: {fileID: 6631219942407801260}
---- !u!114 &5012194067115169406
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2117791794402323369}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 581d90542a5e2114b94701323101c0a4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Platformer::PixelPlatformer.Hittable
+  _idleWaitTime: 3
+  _stompAudioClip: {fileID: 8300000, guid: 92dcbe03742098e4a998055d7a778b24, type: 3}
   _turnAngle: 15
   _jumpHeight: 0.8
   _jumpDuration: 0.6
   _turnSpeed: 0.2
   _fallAcceleration: 1
   _fallSpeed: 0.5
-  _renderer: {fileID: 7222763614365125936}
---- !u!114 &6631219942407801260
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2117791794402323369}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 42ee8006728456e449cfd801198a592c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Platformer::PixelPlatformer.StompImpactTrigger
-  _targetMask:
-    serializedVersion: 2
-    m_Bits: 128
-  _normalThreshold: 0.5
-  _impactForce: 25
