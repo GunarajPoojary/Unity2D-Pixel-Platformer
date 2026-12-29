@@ -6,11 +6,11 @@ A 2D pixel-art platformer developed using **Unity and C#**. Run, jump and wall-j
 
 | Win Screen | Gameplay |
 |---|---|
-| ![Win Screen](Media/gameplay_2.png) | ![Gameplay](Media/gameplay_3.png) |
+| ![Win Screen](Unity2D-Pixel-Platformer/Media/gameplay_2.PNG) | ![Gameplay](Unity2D-Pixel-Platformer/Media/gameplay_3.PNG) |
 
 ## 🎥 Gameplay Video
 
-[Watch Gameplay Demo]([YOUR_VIDEO_LINK_HERE](https://youtu.be/dCWD_KgEHOI))
+[![Watch Gameplay Demo](https://img.youtube.com/vi/dCWD_KgEHOI/0.jpg)](https://youtu.be/dCWD_KgEHOI)
 
 ## 🛠️ Technologies Used
 
